@@ -11,7 +11,6 @@ func main() {
 	fmt.Println("=== PERMAINAN TEBAK ANGKA RAHASIA ===")
 	fmt.Println("Tebak sebuah angka antara 1 sampai 100! (Maksimal 3 percobaan)")
 
-	// Loop berjalan selama belum ketebak DAN percobaan masih di bawah 3
 	for statusTebak == false && jumlahTebakan < 3 {
 		fmt.Printf("\nPercobaan ke-%d - Masukkan tebakan Anda: ", jumlahTebakan+1)
 		fmt.Scan(&tebakan)
